@@ -20,6 +20,11 @@ export default function App() {
     <>
       <div className="App">
         <h1>Attori</h1>
+        <div>
+          {actors.map((actor) => (
+            <h2>{actor.name}</h2>
+          ))}
+        </div>
       </div>
     </>
   );
