@@ -22,7 +22,19 @@ export default function App() {
         <h1>Attori</h1>
         <div>
           {actors.map((actor) => (
-            <h2>{actor.name}</h2>
+            <div>
+              <h2>{actor.name}</h2>
+              <p>Birth year: {actor.birth_year}</p>
+              <p>Nationality: {actor.nationality}</p>
+              <p>Biography: {actor.biography}</p>
+              <img src={actor.image} alt={actor.nome} />
+              <p>known for:</p>
+              <ul>
+                {actor.known_for.map((film) => (
+                  <li>{film}</li>
+                ))}
+              </ul>
+            </div>
           ))}
         </div>
       </div>
