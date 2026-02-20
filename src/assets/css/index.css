@@ -2,10 +2,11 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  font-family: Helvetica, Arial, sans-serif;
 }
 
 img {
-  max-width: 100%;
+  width: 100%;
   display: block;
 }
 
@@ -14,12 +15,48 @@ ul {
   padding: 0;
 }
 
+h1 {
+  text-align: center;
+  color: white;
+  padding-top: 20px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.App {
+  background-color: rgb(15, 15, 15);
+}
 .card {
-  border: 1px solid #ccc;
-  border-radius: 15px;
-  padding: 15px;
+  border-radius: 10px;
+  padding-left: 30px;
+  padding-right: 30px;
+  padding-top: 20px;
+  padding-bottom: 30px;
   width: 300px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  background-color: #f9f9f9;
+  background-color: rgb(200, 200, 200);
   text-align: left;
+}
+
+.card-image-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-bottom: 15px;
+  border: 1px solid none;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  padding: 20px;
+  max-width: 70%;
+  margin: 0 auto;
 }

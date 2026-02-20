@@ -20,18 +20,23 @@ export default function App() {
     <>
       <div className="App">
         <h1>Attori</h1>
-        <div>
+        <div className="grid-container">
           {actors.map((actor) => (
-            <div className="card">
+            <div className="card" key={actor.id}>
               <h2>{actor.name}</h2>
-              <img src={actor.image} alt={actor.nome} />
-              <p>Birth year: {actor.birth_year}</p>
-              <p>Nationality: {actor.nationality}</p>
-              <p>Biography: {actor.biography}</p>
-              <p>known for:</p>
+              <div className="card-image-container">
+                <img src={actor.image} alt={actor.name} />
+              </div>
+              <h3>Birth year:</h3>
+              <p>{actor.birth_year}</p>
+              <h3>Nationality:</h3>
+              <p>{actor.nationality}</p>
+              <h3>Biography:</h3>
+              <p>{actor.biography}</p>
+              <h3>known for:</h3>
               <ul>
-                {actor.known_for.map((film) => (
-                  <li>{film}</li>
+                {actor.known_for.map((film, index) => (
+                  <li key={index}>- {film}</li>
                 ))}
               </ul>
             </div>
