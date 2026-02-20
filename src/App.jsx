@@ -1,8 +1,24 @@
-import reactLogo from "./assets/img/react.svg";
-import "./App.css";
+import { useEffect, useState } from "react";
 
-function App() {
-  return <></>;
+export default function App() {
+  const [actors, setActors] = useState([]);
+
+  useEffect(() => {
+    axios
+      .get("https://lanciweb.github.io/demo/api/actors/")
+      .then((response) => {
+        console.log(response.data);
+        setActors(response.data);
+      })
+      .catch((error) => {
+        console.error("Errore API", error);
+      });
+  }, []);
+  return (
+    <>
+      <div className="App">
+        <h1>Attori</h1>
+      </div>
+    </>
+  );
 }
-
-export default App;
