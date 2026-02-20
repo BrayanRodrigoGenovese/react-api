@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import axios from "axios";
 
 export default function App() {
   const [actors, setActors] = useState([]);
@@ -14,6 +15,7 @@ export default function App() {
         console.error("Errore API", error);
       });
   }, []);
+
   return (
     <>
       <div className="App">
